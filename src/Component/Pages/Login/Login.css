@@ -1,0 +1,413 @@
+.topnav{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    z-index:9999;
+
+}
+
+
+
+.bgc{
+
+    background-color:rgb(35,5,17);
+
+    min-height:100vh;
+
+    padding-top:80px;
+
+}
+
+
+
+.main{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:40px;
+
+    padding:40px;
+
+}
+
+
+
+
+
+/* =====================
+        HEADING
+===================== */
+
+
+.login-inf{
+
+    width:55%;
+
+}
+
+
+
+.desktop-header{
+
+    border-bottom:1px dashed white;
+
+    padding-bottom:40px;
+
+}
+
+
+
+.login-inf h1,
+.mobile-header h1{
+
+    color:white;
+
+    font-size:50px;
+
+    font-family:Georgia,serif;
+
+}
+
+
+
+.login-inf p,
+.mobile-header p{
+
+    color:white;
+
+    font-size:20px;
+
+}
+
+
+
+.mobile-header{
+
+    display:none;
+
+}
+
+
+
+
+
+/* =====================
+        CONTACT
+===================== */
+
+
+.contact-info{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-top:40px;
+
+}
+
+
+
+.contact-info h3{
+
+    color:white;
+
+    font-size:22px;
+
+}
+
+
+
+.contact-info p{
+
+    color:white;
+
+    font-size:18px;
+
+}
+
+
+
+
+
+/* =====================
+        FORM
+===================== */
+
+
+.login-box{
+
+    background:white;
+
+    width:40%;
+
+    padding:30px;
+
+}
+
+
+
+.two-input{
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+
+
+.two-input div{
+
+    width:50%;
+
+}
+
+
+
+.login-box label{
+
+    display:block;
+
+    font-size:18px;
+
+    margin-top:15px;
+
+}
+
+
+
+.login-box input{
+
+    width:100%;
+
+    padding:8px 0;
+
+    border:none;
+
+    border-bottom:2px solid black;
+
+    outline:none;
+
+    font-size:18px;
+
+}
+
+
+
+.login-box p{
+
+    font-size:14px;
+
+}
+
+
+
+.login-box button{
+
+
+    width:100%;
+
+
+    padding:12px;
+
+
+    margin-top:20px;
+
+
+    background:rgb(35,5,17);
+
+
+    color:white;
+
+
+    border:none;
+
+
+    font-size:20px;
+
+
+}
+
+
+
+
+
+
+/* =====================
+        TABLET
+===================== */
+
+
+@media(max-width:1024px){
+
+
+.main{
+
+    flex-direction:column;
+
+}
+
+
+
+.login-inf{
+
+    width:100%;
+
+}
+
+
+
+.login-box{
+
+    width:100%;
+
+}
+
+
+}
+
+
+
+
+
+
+
+
+/* =====================
+        MOBILE
+===================== */
+
+
+@media(max-width:600px){
+
+
+
+.main{
+
+    flex-direction:column;
+
+    padding:20px;
+
+}
+
+
+
+
+
+/* Heading Top */
+
+.mobile-header{
+
+    display:block;
+
+    order:1;
+
+}
+
+
+
+.mobile-header h1{
+
+    font-size:32px;
+
+}
+
+
+
+.mobile-header p{
+
+    font-size:16px;
+
+}
+
+
+
+
+/* Form Middle */
+
+.login-box{
+
+    order:2;
+
+    width:100%;
+
+    padding:20px;
+
+}
+
+
+
+
+/* Contact Bottom */
+
+.login-inf{
+
+    order:3;
+
+    width:100%;
+
+}
+
+
+
+.desktop-header{
+
+    display:none;
+
+}
+
+
+
+.contact-info{
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+
+
+
+.two-input{
+
+    flex-direction:column;
+
+}
+
+
+
+.two-input div{
+
+    width:100%;
+
+}
+
+
+
+.login-box label{
+
+    font-size:16px;
+
+}
+
+
+
+.login-box input{
+
+    font-size:16px;
+
+}
+
+
+
+}

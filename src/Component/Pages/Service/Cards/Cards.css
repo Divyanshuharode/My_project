@@ -1,0 +1,214 @@
+.cards1,
+.cards2 {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: stretch;
+
+    gap: 40px;
+
+    padding: 30px 8%;
+
+    flex-wrap: wrap;
+
+}
+
+
+
+/* All Cards */
+
+.scard1,
+.scard2,
+.scard3,
+.scard4 {
+
+    width: 45%;
+
+    min-width: 300px;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    box-shadow: 3px 5px 15px rgba(0,0,0,0.3);
+
+    transition: 0.3s ease;
+
+}
+
+
+
+/* Hover Effect */
+
+.scard1:hover,
+.scard2:hover,
+.scard3:hover,
+.scard4:hover {
+
+    transform: translateY(-10px);
+
+}
+
+
+
+/* Card Image */
+
+.card-img-top {
+
+    width:100%;
+
+    height:300px;
+
+    object-fit:cover;
+
+}
+
+
+
+/* Card Title */
+
+.card_title {
+
+    font-style: italic;
+
+    font-family: Georgia, 
+    'Times New Roman', Times, serif;
+
+    font-size: clamp(22px,3vw,30px) !important;
+
+    font-weight:700;
+
+}
+
+
+
+/* Card Text */
+
+.card-text {
+
+    font-size:16px !important;
+
+    line-height:1.6;
+
+    font-family:Georgia,
+    'Times New Roman', Times, serif;
+
+}
+
+
+/* Remove br effect */
+
+.card-text br {
+
+    display:none;
+
+}
+
+
+/* Cards Heading */
+
+.cards h1 {
+
+    transform:none;
+
+    font-size:clamp(30px,5vw,50px);
+
+    font-weight:900;
+
+}
+
+
+.cards p {
+
+    transform:none;
+
+    font-size:20px;
+
+}
+
+
+
+/* Tablet */
+
+@media(max-width:900px){
+
+
+    .scard1,
+    .scard2,
+    .scard3,
+    .scard4 {
+
+        width:80%;
+
+    }
+
+
+    .card-img-top {
+
+        height:250px;
+
+    }
+
+}
+
+
+
+/* Mobile */
+
+@media(max-width:600px){
+
+
+    .cards1,
+    .cards2 {
+
+        padding:20px;
+
+        gap:25px;
+
+    }
+
+
+    .scard1,
+    .scard2,
+    .scard3,
+    .scard4 {
+
+        width:100%;
+
+        min-width:auto;
+
+    }
+
+
+    .card-img-top {
+
+        height:220px;
+
+    }
+
+
+    .card-body {
+
+        padding:20px;
+
+        text-align:center;
+
+    }
+
+
+    .card_title {
+
+        font-size:22px !important;
+
+    }
+
+
+    .card-text {
+
+        font-size:14px !important;
+
+    }
+
+}

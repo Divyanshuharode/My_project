@@ -1,0 +1,636 @@
+/* =========================
+   HERO SECTION
+========================= */
+
+.bgimag{
+    background-image: url("https://static.wixstatic.com/media/c837a6_c4edc6a464a243f48b41b86804ee39f0~mv2.jpg/v1/fill/w_1901,h_1015,fp_0.50_0.50,q_85,usm_0.66_1.00_0.01,enc_auto/untitled_Gemini%203%20(Nano%20Banana%20Pro)_2026-05-04_10-10-25_edited.jpg");
+
+    background-position:center;
+    background-size:cover;
+    background-repeat:no-repeat;
+
+    min-height:100vh;
+    width:100%;
+
+    color:white;
+
+    display:flex;
+    align-items:flex-end;
+
+    padding-top:80px;
+}
+
+
+/* =========================
+   HERO CONTENT
+========================= */
+
+
+.homeinf{
+
+    width:100%;
+
+    text-align:center;
+
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+    padding:20px;
+
+}
+
+
+.homeinf h1{
+
+    font-size:75px;
+
+    line-height:1.1;
+
+}
+
+
+
+/* =========================
+ HERO BOTTOM SECTION
+========================= */
+
+
+.sectiondiv{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    border-top:2px dashed white;
+
+    padding:35px 120px;
+
+    font-size:22px;
+
+}
+
+
+.serviceLink{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+}
+
+
+
+/* =========================
+ CARD SECTION
+========================= */
+
+
+.cardsection{
+
+    padding:30px;
+
+}
+
+
+
+/* =========================
+ ADVANTAGE SECTION
+========================= */
+
+
+.advdiv{
+
+    background-color:rgb(81,0,29);
+
+    color:white;
+
+    display:flex;
+
+    padding:40px;
+
+    min-height:90vh;
+
+}
+
+
+.advdiv>div:first-child{
+
+    width:45%;
+
+}
+
+
+.advdiv h1{
+
+    font-size:60px;
+
+}
+
+
+.advdiv h2{
+
+    font-size:35px;
+
+}
+
+
+.advdiv p{
+
+    font-size:20px;
+
+    line-height:1.7;
+
+}
+
+
+.advantageinf{
+
+    width:55%;
+
+    margin-left:6%;
+
+    padding-left:40px;
+
+}
+
+
+
+/* =========================
+ MORE INFORMATION
+========================= */
+
+
+.moreinf{
+
+    width:100%;
+
+    min-height:600px;
+
+    background:white;
+
+    display:flex;
+
+    padding:40px;
+
+    align-items:center;
+
+}
+
+
+.img{
+
+    width:40%;
+
+}
+
+
+.img img{
+
+    width:100%;
+
+    height:450px;
+
+    object-fit:cover;
+
+}
+
+
+
+.imgcont{
+
+    width:60%;
+
+    margin-left:40px;
+
+    padding-top:20px;
+
+}
+
+
+
+.imgcont h1{
+
+    font-size:60px;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+
+.imgcont p{
+
+    font-size:24px;
+
+    margin-top:20px;
+
+    line-height:1.7;
+
+}
+
+
+
+.servicelink{
+
+    width:100%;
+
+    margin-top:120px;
+
+    padding:14px 20px;
+
+    background-color:rgb(81,0,29);
+
+    border:none;
+
+    border-radius:5px;
+
+}
+
+
+.servicelink a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:18px;
+
+}
+
+
+
+/* =========================
+ LOGIN SECTION
+========================= */
+
+
+.loginimg{
+
+    background-image:url("https://static.wixstatic.com/media/c837a6_4cce77d63416488b8a4b2e8d4bf3ec99~mv2.png/v1/fill/w_1901,h_1068,fp_0.50_0.50,q_95,usm_0.66_1.00_0.01,enc_auto/untitled_Gemini%203%20(Nano%20Banana%20Pro)_2026-05-05_08-36-50.png");
+
+
+    background-position:center;
+
+    background-size:cover;
+
+    background-repeat:no-repeat;
+
+
+    height:100vh;
+
+    width:100%;
+
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+
+.login_inf{
+
+    width:40%;
+
+    background:white;
+
+    color:rgb(35,5,17);
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+}
+
+
+
+.login_inf1{
+
+    padding:35px;
+
+}
+
+
+.login_inf h1{
+
+    font-size:50px;
+
+}
+
+
+.login_inf p{
+
+    font-size:20px;
+
+    margin-top:20px;
+
+}
+
+
+
+.login_inf2{
+
+    padding:20px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+
+.login_inf_button{
+
+    width:100%;
+
+    height:50px;
+
+
+    background-color:rgb(81,0,29);
+
+
+    color:white;
+
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+
+    border-radius:5px;
+
+    font-size:18px;
+
+}
+
+
+
+
+
+/* =================================================
+              TABLET RESPONSIVE
+================================================= */
+
+
+@media(max-width:1024px){
+
+
+.bgimag{
+
+    min-height:90vh;
+
+}
+
+
+.homeinf h1{
+
+    font-size:55px;
+
+}
+
+
+.sectiondiv{
+
+    padding:30px 40px;
+
+    font-size:18px;
+
+}
+
+
+
+.advdiv{
+
+    flex-direction:column;
+
+}
+
+
+.advdiv>div:first-child,
+.advantageinf{
+
+    width:100%;
+
+}
+
+
+
+.advantageinf{
+
+    margin-left:0;
+
+    padding-left:0;
+
+    margin-top:40px;
+
+}
+
+
+
+.moreinf{
+
+    flex-direction:column;
+
+}
+
+
+
+.img,
+.imgcont{
+
+    width:100%;
+
+}
+
+
+
+.imgcont{
+
+    margin-left:0;
+
+    margin-top:30px;
+
+}
+
+
+
+.login_inf{
+
+    width:60%;
+
+}
+
+
+
+}
+
+
+
+/* =================================================
+              MOBILE RESPONSIVE
+================================================= */
+
+
+@media(max-width:600px){
+
+
+
+.bgimag{
+
+    min-height:100vh;
+
+    align-items:center;
+
+}
+
+
+
+.homeinf h1{
+
+    font-size:34px;
+
+}
+
+
+
+.sectiondiv{
+
+    flex-direction:column;
+
+    gap:25px;
+
+    padding:25px 10px;
+
+    font-size:15px;
+
+    text-align:center;
+
+}
+
+
+
+.advdiv{
+
+    padding:30px 20px;
+
+}
+
+
+
+.advdiv h1{
+
+    font-size:32px;
+
+}
+
+
+.advdiv h2{
+
+    font-size:25px;
+
+}
+
+
+.advdiv p{
+
+    font-size:16px;
+
+}
+
+
+
+.moreinf{
+
+    padding:25px 15px;
+
+}
+
+
+
+.img img{
+
+    height:300px;
+
+}
+
+
+
+.imgcont h1{
+
+    font-size:32px;
+
+}
+
+
+
+.imgcont p{
+
+    font-size:17px;
+
+}
+
+
+
+.servicelink{
+
+    margin-top:30px;
+
+}
+
+
+
+.loginimg{
+
+    height:80vh;
+
+    padding:20px;
+
+}
+
+
+
+.login_inf{
+
+    width:100%;
+
+}
+
+
+
+.login_inf1{
+
+    padding:25px;
+
+}
+
+
+
+.login_inf h1{
+
+    font-size:30px;
+
+}
+
+
+
+.login_inf p{
+
+    font-size:16px;
+
+}
+
+
+
+}

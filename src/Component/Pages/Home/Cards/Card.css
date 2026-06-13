@@ -1,0 +1,215 @@
+.cardSection{
+
+    padding:30px;
+
+}
+
+
+.cardHeading{
+
+    font-size:60px;
+
+}
+
+
+.cardTop{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    font-size:30px;
+
+}
+
+
+
+.buttC{
+
+    background-color:brown;
+
+    height:50px;
+
+    width:250px;
+
+    color:white;
+
+    border:none;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+}
+
+
+
+/* Cards */
+
+.cardD{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-start;
+
+    margin-top:50px;
+
+    gap:30px;
+
+}
+
+
+
+.serviceCard{
+
+    width:33%;
+
+    border:none;
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+    box-shadow:3px 5px 15px rgba(0,0,0,0.3);
+
+    transition:.3s;
+
+}
+
+
+
+.serviceCard:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+
+.serviceCard img{
+
+    height:300px;
+
+    width:100%;
+
+    object-fit:cover;
+
+}
+
+
+
+
+/* =========================
+      TABLET
+========================= */
+
+
+@media(max-width:1024px){
+
+
+.cardHeading{
+
+    font-size:45px;
+
+}
+
+
+.cardTop{
+
+    font-size:20px;
+
+}
+
+
+.cardD{
+
+    flex-wrap:wrap;
+
+}
+
+
+
+.serviceCard{
+
+    width:45%;
+
+}
+
+
+
+}
+
+
+
+
+/* =========================
+      MOBILE
+========================= */
+
+
+@media(max-width:600px){
+
+
+.cardSection{
+
+    padding:20px;
+
+}
+
+
+.cardHeading{
+
+    font-size:32px;
+
+}
+
+
+
+.cardTop{
+
+    flex-direction:column;
+
+    gap:20px;
+
+    font-size:16px;
+
+}
+
+
+.buttC{
+
+    width:100%;
+
+}
+
+
+
+.cardD{
+
+    flex-direction:column;
+
+}
+
+
+
+.serviceCard{
+
+    width:100%;
+
+}
+
+
+
+.serviceCard img{
+
+    height:250px;
+
+}
+
+
+
+}

@@ -1,0 +1,553 @@
+/* =========================
+   HERO SECTION
+========================= */
+
+.aboutHero{
+
+    min-height:100vh;
+    width:100%;
+
+    background-image:url("https://static.wixstatic.com/media/c837a6_14584077eab94e31bac4e8c398c62d04~mv2.jpg/v1/fill/w_1902,h_1030,fp_0.50_0.50,q_85,usm_0.66_1.00_0.01,enc_auto/c837a6_14584077eab94e31bac4e8c398c62d04~mv2.jpg");
+
+    background-position:center;
+    background-size:cover;
+    background-repeat:no-repeat;
+
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding-top:80px;
+
+}
+
+
+
+.aboutOverlay{
+
+    width:100%;
+    min-height:100vh;
+
+    background:rgba(0,0,0,0.45);
+
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+
+
+    text-align:center;
+
+    color:white;
+
+    padding:20px;
+
+}
+
+
+
+.aboutOverlay h1{
+
+    font-size:clamp(40px,7vw,80px);
+
+    margin-bottom:20px;
+
+}
+
+
+
+.aboutOverlay p{
+
+    font-size:clamp(16px,2vw,24px);
+
+    max-width:700px;
+
+    line-height:1.7;
+
+}
+
+
+
+
+/* =========================
+ COMPANY SECTION
+========================= */
+
+
+.companySection{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+
+    padding:80px 8%;
+
+    gap:40px;
+
+}
+
+
+
+.companyText{
+
+    width:50%;
+
+}
+
+
+
+.companyText h1{
+
+    font-size:clamp(35px,5vw,60px);
+
+    margin-bottom:25px;
+
+    color:rgb(81,0,29);
+
+}
+
+
+
+.companyText p{
+
+    font-size:clamp(16px,2vw,22px);
+
+    line-height:1.8;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.companyText button{
+
+    margin-top:20px;
+
+    background-color:rgb(81,0,29);
+
+    border:none;
+
+    padding:14px 28px;
+
+    border-radius:5px;
+
+}
+
+
+
+.companyText button a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:18px;
+
+}
+
+
+
+.companyImage{
+
+    width:45%;
+
+}
+
+
+
+.companyImage img{
+
+    width:100%;
+
+    height:500px;
+
+    object-fit:cover;
+
+    border-radius:10px;
+
+}
+
+
+
+/* =========================
+ MISSION SECTION
+========================= */
+
+
+.missionSection{
+
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+
+    padding:80px 8%;
+
+
+    background:#f5f5f5;
+
+
+    flex-wrap:wrap;
+
+}
+
+
+
+.missionCard{
+
+
+    width:30%;
+
+    min-width:280px;
+
+
+    background:white;
+
+
+    padding:35px;
+
+
+    border-radius:10px;
+
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+
+
+}
+
+
+
+.missionCard h2{
+
+    font-size:clamp(25px,3vw,35px);
+
+    margin-bottom:20px;
+
+    color:rgb(81,0,29);
+
+}
+
+
+
+.missionCard p{
+
+    font-size:18px;
+
+    line-height:1.7;
+
+}
+
+
+
+/* =========================
+ STATS SECTION
+========================= */
+
+
+.statsSection{
+
+
+    width:100%;
+
+
+    display:flex;
+
+    justify-content:space-around;
+
+    align-items:center;
+
+
+    padding:70px 40px;
+
+
+    background:rgb(81,0,29);
+
+
+    color:white;
+
+
+    flex-wrap:wrap;
+
+    gap:40px;
+
+}
+
+
+
+.statBox{
+
+    text-align:center;
+
+}
+
+
+
+.statBox h1{
+
+    font-size:clamp(40px,6vw,65px);
+
+}
+
+
+
+.statBox p{
+
+    font-size:20px;
+
+}
+
+
+
+/* =========================
+ CTA SECTION
+========================= */
+
+
+.aboutCta{
+
+
+    width:100%;
+
+
+    min-height:70vh;
+
+
+    background-image:url("https://static.wixstatic.com/media/c837a6_4cce77d63416488b8a4b2e8d4bf3ec99~mv2.png/v1/fill/w_1901,h_1068,fp_0.50_0.50,q_95,usm_0.66_1.00_0.01,enc_auto/untitled_Gemini%203%20(Nano%20Banana%20Pro)_2026-05-05_08-36-50.png");
+
+
+    background-position:center;
+
+    background-size:cover;
+
+
+    display:flex;
+
+    flex-direction:column;
+
+
+    justify-content:center;
+
+    align-items:center;
+
+
+    text-align:center;
+
+
+    color:white;
+
+
+    padding:30px;
+
+}
+
+
+
+.aboutCta h1{
+
+
+    font-size:clamp(35px,5vw,65px);
+
+    margin-bottom:20px;
+
+
+}
+
+
+
+.aboutCta p{
+
+
+    font-size:clamp(16px,2vw,24px);
+
+    margin-bottom:35px;
+
+
+}
+
+
+
+.ctaButton{
+
+
+    background-color:rgb(81,0,29);
+
+    color:white;
+
+
+    text-decoration:none;
+
+
+    padding:15px 35px;
+
+
+    border-radius:5px;
+
+
+    font-size:18px;
+
+
+}
+
+
+
+
+.ctaButton:hover{
+
+    background-color:rgb(110,0,40);
+
+}
+
+
+
+
+
+/* =========================
+ TABLET RESPONSIVE
+========================= */
+
+
+@media(max-width:900px){
+
+
+.companySection{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+
+.companyText,
+.companyImage{
+
+    width:100%;
+
+}
+
+
+.companyImage img{
+
+    height:400px;
+
+}
+
+
+
+.missionCard{
+
+    width:45%;
+
+}
+
+
+
+}
+
+
+
+/* =========================
+ MOBILE RESPONSIVE
+========================= */
+
+
+@media(max-width:600px){
+
+
+
+.aboutHero{
+
+    min-height:80vh;
+
+}
+
+
+
+.aboutOverlay{
+
+    min-height:80vh;
+
+}
+
+
+
+.companySection{
+
+    padding:50px 20px;
+
+}
+
+
+
+.companyImage img{
+
+    height:300px;
+
+}
+
+
+
+.missionSection{
+
+    padding:50px 20px;
+
+}
+
+
+
+.missionCard{
+
+    width:100%;
+
+}
+
+
+
+.statsSection{
+
+    padding:50px 20px;
+
+}
+
+
+
+.statBox{
+
+    width:100%;
+
+}
+
+
+
+.aboutCta{
+
+    min-height:60vh;
+
+}
+
+
+
+.ctaButton{
+
+    width:200px;
+
+    text-align:center;
+
+}
+
+
+}

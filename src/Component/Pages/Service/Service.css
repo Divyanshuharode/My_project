@@ -1,0 +1,305 @@
+/* Global Fix */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html,
+body,
+#root,
+.App {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+
+/* Navbar */
+.topnav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+
+    background: rgba(0,0,0,0.2);
+    backdrop-filter: blur(10px);
+}
+
+
+/* Heading Section */
+
+.headingtop {
+
+    margin-top: 80px;
+    padding: 50px 20px;
+
+    text-align: center;
+
+    background-color: rgb(246,245,242);
+    color: rgb(35,5,17);
+}
+
+
+.headingtop h1 {
+
+    transform: scaleX(1.1);
+
+    font-size: clamp(35px,5vw,70px);
+
+    font-weight: 900;
+}
+
+
+.headingtop p {
+
+    margin-top: 20px;
+
+    font-size: clamp(16px,2vw,25px);
+
+    font-family: Georgia, 
+    'Times New Roman', Times, serif;
+}
+
+
+
+/* Top Image */
+
+.topimg {
+
+    width:100%;
+
+    height:90vh;
+
+    background-image:url("https://static.wixstatic.com/media/nsplsh_f23b701da7b94c4aaa80f06a764db472~mv2.jpg/v1/fill/w_1899,h_887,fp_0.50_0.50,q_85,usm_0.66_1.00_0.01,enc_auto/Image%20by%20Sander%20Yigin.jpg");
+
+    background-position:center;
+
+    background-size:cover;
+
+}
+
+
+
+/* Cards Section */
+
+.cards {
+
+    padding:60px 20px;
+
+    text-align:center;
+
+}
+
+
+.cards h1 {
+
+    font-size:clamp(30px,4vw,55px);
+
+    font-weight:900;
+
+}
+
+
+.cards p {
+
+    margin-top:20px;
+
+    font-size:20px;
+
+}
+
+
+
+/* Bottom Image Section */
+
+
+.bottum_img {
+
+
+    width:100%;
+
+    min-height:100vh;
+
+
+    background-image:url("https://static.wixstatic.com/media/nsplsh_bd1002c123cb4d51a9306110721260a1~mv2.jpg/v1/fill/w_1902,h_1342,fp_0.51_0.67,q_90,usm_0.66_1.00_0.01,enc_auto/Image%20by%20Mitchell%20Luo.jpg");
+
+
+    background-position:center;
+
+    background-size:cover;
+
+    background-repeat:no-repeat;
+
+
+    text-align:center;
+
+
+    padding:100px 20px;
+
+}
+
+
+
+.bottum_img h1 {
+
+    transform:scaleX(1.1);
+
+    font-size:clamp(35px,5vw,70px);
+
+    font-weight:900;
+
+}
+
+
+
+.bottum_img p {
+
+    margin-top:20px;
+
+    font-size:clamp(16px,2vw,25px);
+
+    font-weight:700;
+
+}
+
+
+
+.bottum_img button {
+
+
+    margin-top:30px;
+
+
+    background-color:rgb(81,0,29);
+
+    color:white;
+
+
+    border:none;
+
+    border-radius:5px;
+
+
+    width:200px;
+
+    height:45px;
+
+
+    cursor:pointer;
+
+}
+
+
+
+/* Tablet */
+
+@media(max-width:900px){
+
+
+    .topimg{
+
+        height:70vh;
+
+    }
+
+
+    .bottum_img{
+
+        padding-top:70px;
+
+    }
+
+
+}
+
+
+
+/* Mobile */
+
+@media(max-width:600px){
+
+
+    .headingtop{
+
+        padding:40px 15px;
+
+    }
+
+
+    .headingtop h1{
+
+        transform:none;
+
+    }
+
+
+    .headingtop p br,
+    .cards p br,
+    .bottum_img p br{
+
+        display:none;
+
+    }
+
+
+
+    .topimg{
+
+        height:55vh;
+
+    }
+
+
+
+    .cards{
+
+        padding:40px 15px;
+
+    }
+
+
+
+    .bottum_img{
+
+        min-height:80vh;
+
+        padding:50px 15px;
+
+    }
+
+
+    .bottum_img h1{
+
+        transform:none;
+
+    }
+
+
+
+   .bottum_img button {
+
+    margin-top:30px;
+
+    background-color:rgb(81,0,29);
+
+    color:white;
+
+    border:none;
+
+    border-radius:5px;
+
+    width:200px;
+    min-width:200px;
+
+    height:45px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    white-space:nowrap;
+}
+
+}
