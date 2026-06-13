@@ -84,7 +84,7 @@ function Login() {
 
 
                             <p>
-                                F-30 Rajharsh colony
+                                F-sector Rajharsh colony
                                 <br />
                                 Kolar Road Bhopal (MP)
                             </p>
@@ -104,7 +104,7 @@ function Login() {
 
 
                             <p>
-                                +91 1234567890
+                                +91 ********3212
                             </p>
 
 
